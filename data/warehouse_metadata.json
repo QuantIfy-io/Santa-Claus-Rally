@@ -1,0 +1,16 @@
+{
+  "source": "yahoo",
+  "rows": 19368,
+  "start": "1950-01-03",
+  "end": "2026-12-24",
+  "columns": [
+    "spx",
+    "dji",
+    "comp",
+    "rut",
+    "spy",
+    "qqq",
+    "iwm"
+  ],
+  "written_utc": "2026-12-26T18:15:11Z"
+}
